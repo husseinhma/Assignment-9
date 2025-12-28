@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+    <link rel="stylesheet" href="css/all.min.css">
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11.26.17/dist/sweetalert2.min.css">
+</head>
+
+<body>
+
+
+
+
+
+
+
+
+
+
+
+    <main class="position-relative">
+
+        <!-- Navbar -->
+        <nav class="navbar navbar-light bg-white shadow-sm px-5 py-3">
+            <div class="container">
+                <div class="d-flex align-items-center gap-2">
+                    <div class="logo-box">
+                        <i class="fa-solid fa-address-book"></i>
+                    </div>
+                    <div>
+                        <strong class="fs-4">Contact<span class="hub">Hub</span></strong><br>
+                        <small class="text-muted">Smart Contact Manager</small>
+                    </div>
+                </div>
+
+                <div class="d-flex align-items-center gap-3">
+                    <button class="btn text-white rounded-3 px-3 py-2 btn-add" id="addContactBtn"
+                        onclick="addContactFunc()">
+                        <i class="fa-solid fa-plus"></i> Add Contact
+                    </button>
+                    <i class="fa-regular fa-bell fs-5"></i>
+                    <i class="fa-solid fa-gear fs-5"></i>
+                    <img src="images/avatar.jpg" class="rounded-4 avatar-img">
+                </div>
+            </div>
+        </nav>
+
+        <div class="container my-4">
+
+            <!-- Stats -->
+            <div class="row g-4 mb-4">
+                <div class="col-md-4">
+                    <div class="stat-card">
+                        <div class="stat-icon blue">
+                            <i class="fa-solid fa-users"></i>
+                        </div>
+                        <div>
+                            <small>TOTAL</small>
+                            <h4 id="totalNum">0</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="stat-card">
+                        <div class="stat-icon orange">
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <div>
+                            <small>FAVORITES</small>
+                            <h4 id="favNUM">0</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="stat-card">
+                        <div class="stat-icon red">
+                            <i class="fa-solid fa-heart-pulse"></i>
+                        </div>
+                        <div>
+                            <small>EMERGENCY</small>
+                            <h4 id="emerNum">0</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <!-- LEFT -->
+                <div class="w-75">
+                    <h2 class="fw-bold">All Contacts</h2>
+                    <p class="text-muted">Manage and organize your <span id="contactNum">0</span> contacts</p>
+
+                    <div class="search-box mb-4">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" placeholder="Search contacts" oninput="searchByName(this.value)">
+                    </div>
+
+
+
+
+
+
+
+
+
+
+
+                    <!-- ********************************** start card **************************************** -->
+
+                    <div id="card" class="d-flex gap-3 flex-wrap"></div>
+                    <!-- <div class="contact-card w-50 d-flex">
+                        <div class="d-flex gap-3">
+                            <div class="avatar">OC</div>
+
+                            <div class="flex-grow-1">
+                                <h5>Ora Carter</h5>
+
+                                <div class="contact-info">
+                                    <span><i class="fa-solid fa-phone"></i> 01285949740</span>
+                                    <span><i class="fa-solid fa-envelope"></i> vaqure@mailinator.com</span>
+                                    <span><i class="fa-solid fa-location-dot"></i> Assumenda lorem anim</span>
+                                </div>
+
+                                <span class="badge custom-badge">Other</span>
+                                <span class="badge custom-badge text-danger"><i class="fa-solid fa-heart-pulse"></i>
+                                    Emergency</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-actions">
+                            <button><i class="fa-solid fa-phone"></i></button>
+                            <button><i class="fa-solid fa-envelope"></i></button>
+                            <button><i class="fa-regular fa-star"></i></button>
+                            <button><i class="fa-regular fa-heart"></i></button>
+                            <button><i class="fa-solid fa-pen"></i></button>
+                            <button><i class="fa-solid fa-trash"></i></button>
+                        </div>
+                    </div> -->
+                </div>
+
+
+                <!-- ********************************** end card **************************************** -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <!-- RIGHT -->
+                <div class="w-25">
+                    <div class="side-card fav d-flex flex-column g-2">
+                        <h5><i class="fa-solid fa-star"></i> Favorites</h5>
+                        <div class="favorites" id="favorites">
+                            <p>No favorites yet</p>
+                        </div>
+                        <!-- <div class="contact-card d-flex justify-content-between align-items-center">
+                            <div class="avatar ap">AP</div>
+
+                            <div class="info d-flex flex-column justify-content-end">
+                                <p class="name text-black">Ava Padilla</p>
+                                <p>01285929506</p>
+                            </div>
+                            <a href="tel:01285929506"> <button><i class="fa-solid fa-phone"></i></button>
+                            </a>
+                        </div> -->
+                    </div>
+
+                    <div class="side-card emergency">
+                        <h5 class="mb-2"><i class="fa-solid fa-heart-pulse"></i> Emergency</h5>
+                        <div class="emer" id="emer">
+                            <p>No emergency contacts</p>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+
+
+    </main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- ********************************** start form ************************************* -->
+
+
+    <div class="layer position-fixed py-5 d-none" id="layer">
+        <div
+            class="container-fluid overflow-auto my-5 my-auto mx-auto bg-white w-40 py-2 px-2 rounded-4 flex-column px-4 layer-form">
+            <div class="py-3 border-bottom border-black border-opacity-25 d-flex justify-content-between">
+                <h2 class="fs-4">Add New Contact</h2>
+                <i class="fa-solid fa-xmark xmark" id="xmark" onclick="xmarxCancel()"></i>
+            </div>
+
+            <div class="rounded-circle addNC mx-auto mt-3 d-flex justify-content-center align-items-center">
+                <i class="fa-solid fa-user fa-2xl" style="color: #fff;"></i>
+            </div>
+            <input type="file" class="form-control my-3 imgInput">
+
+
+
+
+
+            <label for="nameInput" class="my-1 fw-bold required mt-2">Full Name</label>
+            <input type="text" id="nameInput" class="form-control py-2 mb-2" placeholder="Enter full name">
+            <div id="alertName" class="alert alert-danger d-none">Name should contain only letters and spaces (2-50
+                characters)</div>
+
+            <label for="phoneInput" class="my-1 fw-bold required mt-2">Phone Number</label>
+            <input type="tel" id="phoneInput" class="form-control py-2 mb-2" placeholder="e.g, 01012345678">
+            <div id="alertPhone" class="alert alert-danger d-none">Please enter a valid Egyptian phone number</div>
+
+            <label for="emailInput" class="my-1 fw-bold  mt-2">Email Address</label>
+            <input type="text" id="emailInput" class="form-control py-2  mb-2" placeholder="name@example.com">
+            <div id="alertEmail" class="alert alert-danger d-none">Please enter a valid email address</div>
+
+            <label for="addressInput" class="my-1 fw-bold mt-2">Address</label>
+            <input type="text" id="addressInput" class="form-control py-2 mb-2" placeholder="Enter Address">
+
+            <label for="groupInput" class="my-1 fw-bold mt-2">Group</label>
+            <select name="groupInput" id="groupInput" class="form-control mb-2">
+                <option value="">select a group</option>
+                <option value="Family">Family</option>
+                <option value="Friends">Friends</option>
+                <option value="Work">Work</option>
+                <option value="School">School</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <label for="notesInput" class=" mt-2">Notes</label>
+            <textarea name="notesInput" id="notesInput" placeholder="Add notes about this contact"
+                class="form-control"></textarea>
+
+            <input type="checkbox" id="checkboxInput1" class="p-5  mt-4">
+            <label for="checkboxInput1">
+                <i class="fa-solid fa-star" style="color: #FFD43B;"></i> Favorites
+            </label>
+
+            <input type="checkbox" id="checkboxInput2" class="p-5  mt-4">
+            <label for="checkboxInput2">
+                <i class="fa-solid fa-heart-pulse" style="color: #fa0025;"></i> Emergency
+            </label>
+
+            <div class="btns my-4 d-flex flex-row">
+                <button class="w-50 btn btn-gray me-2 rounded-3 py-2" id="cancelBtn"
+                    onclick="xmarxCancel()">Cancel</button>
+
+
+                <button id="btnAdd" class="w-50 btn btn-purple ms-2 rounded-3 py-2 text-white d-block"
+                    onclick="addContact()"><i class="fa-solid fa-check" style="color: #ffffff;"></i> Save
+                    Contact</button>
+
+                <button id="btnUpdate" class="w-50 btn btn-purple ms-2 rounded-3 py-2 text-white d-none"
+                    onclick="updateContact()"><i class="fa-solid fa-check" style="color: #ffffff;"></i> Save
+                    Contact</button>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ********************************** end form ************************************* -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.26.17/dist/sweetalert2.all.min.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,269 @@
+/* fonts */
+
+
+
+html,
+body {
+    scroll-behavior: smooth;
+}
+
+
+img {
+    display: block;
+}
+
+
+button {
+    cursor: pointer
+}
+
+
+
+/* ::selection {
+    background-color: #FFD15B;
+} */
+
+
+
+
+
+
+
+
+body {
+    background: #f6f8fc;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* Logo */
+.logo-box {
+    width: 48px;
+    height: 48px;
+    background: #6c4df4;
+    color: #fff;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hub {
+    color: #7F22FE;
+}
+
+.btn-add {
+    background-color: #7F22FE;
+}
+
+.avatar-img {
+    width: 40px;
+}
+
+.btn-add:hover {
+    background-color: #7F22FE;
+}
+
+/* Stat Cards */
+.stat-card {
+    background: #fff;
+    border-radius: 18px;
+    padding: 22px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, .06);
+}
+
+.stat-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+}
+
+.stat-icon.blue {
+    background: #3b82f6;
+}
+
+.stat-icon.orange {
+    background: #f59e0b;
+}
+
+.stat-icon.red {
+    background: #ef4444;
+}
+
+/* Search */
+.search-box {
+    background: #fff;
+    border-radius: 14px;
+    padding: 14px 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, .05);
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+    width: 100%;
+}
+
+/* Contact Card */
+.contact-card {
+    background: #fff;
+    border-radius: 22px;
+    padding: 22px;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, .08);
+}
+
+.avatar {
+    width: 56px;
+    height: 56px;
+    background: #10b981;
+    color: #fff;
+    border-radius: 16px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.custom-badge {
+    background: #f3f4f6;
+    color: #374151;
+    margin-top: 10px;
+}
+
+/* Actions */
+.contact-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.contact-actions button {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    border: none;
+    background: #f3f4f6;
+    color: #374151;
+}
+
+/* Side Cards */
+.side-card {
+    background: #fff;
+    border-radius: 22px;
+    padding: 22px;
+    margin-bottom: 20px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, .05);
+}
+
+.side-card p {
+    color: #6b7280;
+}
+
+.fav {
+    background: #fff7ed;
+}
+
+.emergency {
+    background: #fee2e2;
+}
+
+
+
+.w-40 {
+    width: 40%;
+}
+
+.w-48 {
+    width: 48%;
+}
+
+
+
+.layer {
+    background-color: #0000008f;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+}
+
+.layer-form {
+    height: 600px;
+    overflow-y: scroll;
+    scrollbar-width: none;
+}
+
+.addNC {
+    height: 100px;
+    width: 100px;
+    background-color: #2674FF;
+}
+
+
+.required::after {
+    content: " *";
+    color: red;
+    font-weight: bold;
+}
+
+.xmark {
+    cursor: pointer;
+}
+
+
+.btn-gray {
+    background-color: #F3F4F6;
+}
+
+.btn-purple {
+    background-color: #5A37F8;
+}
+
+.btn-gray:hover {
+    background-color: #F3F4F6;
+}
+
+.btn-purple:hover {
+    background-color: #5A37F8;
+}
+
+
+
+
+/* .avatar {
+    width: 56px;
+    height: 56px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 20px;
+    color: #fff;
+    user-select: none;
+} */
+
+
+
+.info{
+    line-height: 8px;
+}
